@@ -5,8 +5,8 @@
   <outline>
     <contour>
       <point x="709" y="292" type="line"/>
-      <point x="709" y="1793" type="line"/>
-      <point x="604" y="1793" type="line"/>
+      <point x="709" y="1800" type="line"/>
+      <point x="604" y="1800" type="line"/>
       <point x="604" y="425" type="line"/>
       <point x="643" y="448" type="line"/>
       <point x="278" y="653" type="line"/>
@@ -16,10 +16,10 @@
       <point x="346" y="495" type="line"/>
     </contour>
     <contour>
-      <point x="1198" y="1793" type="line"/>
+      <point x="1198" y="1800" type="line"/>
       <point x="1198" y="296" type="line"/>
       <point x="1305" y="296" type="line"/>
-      <point x="1305" y="1793" type="line"/>
+      <point x="1305" y="1800" type="line"/>
     </contour>
     <contour>
       <point x="1215" y="1065" type="line"/>
@@ -31,7 +31,7 @@
   <lib>
     <dict>
       <key>public.markColor</key>
-      <string>0.67,0.95,0.38,1</string>
+      <string>0.97,1,0,1</string>
     </dict>
   </lib>
 </glyph>

@@ -16,28 +16,28 @@
       <point x="369" y="207" type="line"/>
     </contour>
     <contour>
-      <point x="1374" y="1013" type="line"/>
-      <point x="210" y="1013" type="line"/>
-      <point x="210" y="909" type="line"/>
-      <point x="1374" y="909" type="line"/>
+      <point x="1374" y="1020" type="line"/>
+      <point x="210" y="1020" type="line"/>
+      <point x="210" y="916" type="line"/>
+      <point x="1374" y="916" type="line"/>
     </contour>
     <contour>
-      <point x="1305" y="1793" type="line"/>
-      <point x="1199" y="1793" type="line"/>
-      <point x="1199" y="1315" type="line"/>
-      <point x="1234" y="1332" type="line"/>
-      <point x="739" y="1733" type="line"/>
+      <point x="1305" y="1800" type="line"/>
+      <point x="1199" y="1800" type="line"/>
+      <point x="1199" y="1322" type="line"/>
+      <point x="1234" y="1339" type="line"/>
+      <point x="739" y="1740" type="line"/>
       <point x="739" y="0" type="line"/>
       <point x="845" y="0" type="line"/>
-      <point x="845" y="1556" type="line"/>
-      <point x="810" y="1539" type="line"/>
-      <point x="1305" y="1138" type="line"/>
+      <point x="845" y="1563" type="line"/>
+      <point x="810" y="1546" type="line"/>
+      <point x="1305" y="1145" type="line"/>
     </contour>
   </outline>
   <lib>
     <dict>
       <key>public.markColor</key>
-      <string>0.67,0.95,0.38,1</string>
+      <string>0.97,1,0,1</string>
     </dict>
   </lib>
 </glyph>

@@ -21,8 +21,8 @@
       <point x="1036" y="85"/>
     </contour>
     <contour>
-      <point x="842" y="1793" type="line"/>
-      <point x="735" y="1793" type="line"/>
+      <point x="842" y="1800" type="line"/>
+      <point x="735" y="1800" type="line"/>
       <point x="735" y="72" type="line"/>
       <point x="842" y="72" type="line"/>
     </contour>
@@ -44,7 +44,7 @@
   <lib>
     <dict>
       <key>public.markColor</key>
-      <string>0.67,0.95,0.38,1</string>
+      <string>0.97,1,0,1</string>
     </dict>
   </lib>
 </glyph>

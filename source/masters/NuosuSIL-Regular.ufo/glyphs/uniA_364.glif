@@ -48,22 +48,22 @@
       <point x="1138" y="603"/>
     </contour>
     <contour>
-      <point x="747" y="1794" type="line"/>
+      <point x="747" y="1800" type="line"/>
       <point x="747" y="1287" type="line"/>
       <point x="853" y="1287" type="line"/>
-      <point x="853" y="1794" type="line"/>
+      <point x="853" y="1800" type="line"/>
     </contour>
     <contour>
       <point x="747" y="1060" type="line"/>
-      <point x="747" y="1" type="line"/>
-      <point x="853" y="1" type="line"/>
+      <point x="747" y="0" type="line"/>
+      <point x="853" y="0" type="line"/>
       <point x="853" y="1060" type="line"/>
     </contour>
   </outline>
   <lib>
     <dict>
       <key>public.markColor</key>
-      <string>0.67,0.95,0.38,1</string>
+      <string>0.97,1,0,1</string>
     </dict>
   </lib>
 </glyph>

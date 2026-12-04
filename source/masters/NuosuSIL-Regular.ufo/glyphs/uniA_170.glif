@@ -15,8 +15,8 @@
       <point x="704" y="1532" type="line"/>
       <point x="665" y="1509" type="line"/>
       <point x="1217" y="1207" type="line"/>
-      <point x="1217" y="1793" type="line"/>
-      <point x="1110" y="1793" type="line"/>
+      <point x="1217" y="1800" type="line"/>
+      <point x="1110" y="1800" type="line"/>
       <point x="1110" y="1340" type="line"/>
       <point x="1150" y="1364" type="line"/>
       <point x="597" y="1664" type="line"/>
@@ -37,7 +37,7 @@
   <lib>
     <dict>
       <key>public.markColor</key>
-      <string>0.67,0.95,0.38,1</string>
+      <string>0.97,1,0,1</string>
     </dict>
   </lib>
 </glyph>

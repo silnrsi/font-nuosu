@@ -6,26 +6,26 @@
     <contour>
       <point x="272" y="1083" type="line"/>
       <point x="469" y="1083" type="line"/>
-      <point x="469" y="1608" type="line"/>
-      <point x="359" y="1603" type="line"/>
+      <point x="469" y="1615" type="line"/>
+      <point x="359" y="1610" type="line"/>
       <point x="1123" y="0" type="line"/>
       <point x="1349" y="0" type="line"/>
-      <point x="1349" y="1793" type="line"/>
-      <point x="1121" y="1793" type="line"/>
+      <point x="1349" y="1800" type="line"/>
+      <point x="1121" y="1800" type="line"/>
       <point x="296" y="61" type="line"/>
       <point x="478" y="-14" type="line"/>
-      <point x="1249" y="1603" type="line"/>
-      <point x="1152" y="1608" type="line"/>
+      <point x="1249" y="1610" type="line"/>
+      <point x="1152" y="1615" type="line"/>
       <point x="1152" y="187" type="line"/>
       <point x="1250" y="190" type="line"/>
-      <point x="486" y="1794" type="line"/>
-      <point x="272" y="1794" type="line"/>
+      <point x="486" y="1801" type="line"/>
+      <point x="272" y="1801" type="line"/>
     </contour>
   </outline>
   <lib>
     <dict>
       <key>public.markColor</key>
-      <string>0.67,0.95,0.38,1</string>
+      <string>0.97,1,0,1</string>
     </dict>
   </lib>
 </glyph>

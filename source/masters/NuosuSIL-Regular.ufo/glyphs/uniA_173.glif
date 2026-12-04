@@ -4,34 +4,34 @@
   <unicode hex="A173"/>
   <outline>
     <contour>
-      <point x="845" y="-24" type="line"/>
-      <point x="845" y="707" type="line"/>
-      <point x="806" y="686" type="line"/>
-      <point x="1045" y="552" type="line"/>
-      <point x="1098" y="640" type="line"/>
-      <point x="739" y="843" type="line"/>
-      <point x="739" y="111" type="line"/>
-      <point x="778" y="133" type="line"/>
-      <point x="542" y="270" type="line"/>
-      <point x="487" y="182" type="line"/>
+      <point x="845" y="-20" type="line"/>
+      <point x="845" y="711" type="line"/>
+      <point x="806" y="690" type="line"/>
+      <point x="1045" y="556" type="line"/>
+      <point x="1098" y="644" type="line"/>
+      <point x="739" y="847" type="line"/>
+      <point x="739" y="115" type="line"/>
+      <point x="778" y="137" type="line"/>
+      <point x="542" y="274" type="line"/>
+      <point x="487" y="186" type="line"/>
     </contour>
     <contour>
-      <point x="272" y="1793" type="line"/>
-      <point x="1228" y="642" type="line"/>
-      <point x="1311" y="709" type="line"/>
-      <point x="467" y="1724" type="line"/>
-      <point x="451" y="1689" type="line"/>
-      <point x="1132" y="1689" type="line"/>
-      <point x="1116" y="1724" type="line"/>
-      <point x="275" y="709" type="line"/>
-      <point x="358" y="642" type="line"/>
-      <point x="1311" y="1793" type="line"/>
+      <point x="272" y="1800" type="line"/>
+      <point x="1228" y="649" type="line"/>
+      <point x="1311" y="716" type="line"/>
+      <point x="467" y="1731" type="line"/>
+      <point x="451" y="1696" type="line"/>
+      <point x="1132" y="1696" type="line"/>
+      <point x="1116" y="1731" type="line"/>
+      <point x="275" y="716" type="line"/>
+      <point x="358" y="649" type="line"/>
+      <point x="1311" y="1800" type="line"/>
     </contour>
   </outline>
   <lib>
     <dict>
       <key>public.markColor</key>
-      <string>0.67,0.95,0.38,1</string>
+      <string>0.97,1,0,1</string>
     </dict>
   </lib>
 </glyph>

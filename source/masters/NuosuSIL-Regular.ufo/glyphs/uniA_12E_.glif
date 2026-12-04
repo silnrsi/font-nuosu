@@ -27,23 +27,15 @@
     </contour>
     <contour>
       <point x="1089" y="1054" type="line"/>
-      <point x="730" y="1348" type="line"/>
-      <point x="635" y="1426" type="line"/>
       <point x="321" y="1683" type="line"/>
       <point x="252" y="1603" type="line"/>
-      <point x="603" y="1315" type="line"/>
-      <point x="709" y="1231" type="line"/>
       <point x="1018" y="975" type="line"/>
     </contour>
     <contour>
       <point x="252" y="1054" type="line"/>
       <point x="321" y="974" type="line"/>
-      <point x="635" y="1231" type="line"/>
-      <point x="715" y="1296" type="line"/>
       <point x="1089" y="1603" type="line"/>
       <point x="1018" y="1682" type="line"/>
-      <point x="703" y="1424" type="line"/>
-      <point x="604" y="1342" type="line"/>
     </contour>
   </outline>
   <lib>

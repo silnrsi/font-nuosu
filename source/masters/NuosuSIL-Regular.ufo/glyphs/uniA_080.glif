@@ -18,20 +18,20 @@
     <contour>
       <point x="287" y="0" type="line"/>
       <point x="393" y="0" type="line"/>
-      <point x="393" y="1793" type="line"/>
-      <point x="287" y="1793" type="line"/>
+      <point x="393" y="1800" type="line"/>
+      <point x="287" y="1800" type="line"/>
     </contour>
     <contour>
       <point x="1207" y="0" type="line"/>
       <point x="1313" y="0" type="line"/>
-      <point x="1313" y="1793" type="line"/>
-      <point x="1207" y="1793" type="line"/>
+      <point x="1313" y="1800" type="line"/>
+      <point x="1207" y="1800" type="line"/>
     </contour>
   </outline>
   <lib>
     <dict>
       <key>public.markColor</key>
-      <string>0.67,0.95,0.38,1</string>
+      <string>0.97,1,0,1</string>
     </dict>
   </lib>
 </glyph>

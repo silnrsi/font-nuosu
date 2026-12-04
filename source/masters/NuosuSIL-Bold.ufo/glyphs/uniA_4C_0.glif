@@ -4,24 +4,24 @@
   <unicode hex="A4C0"/>
   <outline>
     <contour>
-      <point x="325" y="1822" type="line"/>
-      <point x="154" y="1720" type="line"/>
-      <point x="1183" y="0" type="line"/>
-      <point x="1404" y="0" type="line"/>
-      <point x="1404" y="1800" type="line"/>
-      <point x="1185" y="1800" type="line"/>
-      <point x="151" y="72" type="line"/>
-      <point x="320" y="-33" type="line"/>
-      <point x="1298" y="1603" type="line"/>
-      <point x="1207" y="1608" type="line"/>
-      <point x="1207" y="187" type="line"/>
-      <point x="1300" y="190" type="line"/>
+      <point x="320" y="1822" type="line"/>
+      <point x="149" y="1720" type="line"/>
+      <point x="1178" y="0" type="line"/>
+      <point x="1399" y="0" type="line"/>
+      <point x="1399" y="1800" type="line"/>
+      <point x="1180" y="1800" type="line"/>
+      <point x="146" y="72" type="line"/>
+      <point x="315" y="-33" type="line"/>
+      <point x="1293" y="1603" type="line"/>
+      <point x="1202" y="1608" type="line"/>
+      <point x="1202" y="187" type="line"/>
+      <point x="1295" y="190" type="line"/>
     </contour>
   </outline>
   <lib>
     <dict>
       <key>public.markColor</key>
-      <string>0.67,0.95,0.38,1</string>
+      <string>0.97,1,0,1</string>
     </dict>
   </lib>
 </glyph>

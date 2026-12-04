@@ -5,25 +5,25 @@
   <anchor x="800" y="1900" name="top"/>
   <outline>
     <contour>
-      <point x="461" y="745" type="line"/>
-      <point x="668" y="745" type="line"/>
+      <point x="461" y="756" type="line"/>
+      <point x="668" y="756" type="line"/>
       <point x="668" y="1598" type="line"/>
       <point x="461" y="1598" type="line"/>
     </contour>
     <contour>
-      <point x="1248" y="-31" type="line"/>
+      <point x="1248" y="-20" type="line"/>
       <point x="1248" y="1800" type="line"/>
       <point x="1041" y="1800" type="line"/>
-      <point x="1041" y="175" type="line"/>
-      <point x="1146" y="235" type="line"/>
-      <point x="309" y="621" type="line"/>
-      <point x="226" y="440" type="line"/>
+      <point x="1041" y="186" type="line"/>
+      <point x="1146" y="246" type="line"/>
+      <point x="309" y="632" type="line"/>
+      <point x="226" y="451" type="line"/>
     </contour>
   </outline>
   <lib>
     <dict>
       <key>public.markColor</key>
-      <string>0.67,0.95,0.38,1</string>
+      <string>0.97,1,0,1</string>
     </dict>
   </lib>
 </glyph>

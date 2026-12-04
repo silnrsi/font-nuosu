@@ -17,7 +17,7 @@
       <point x="720" y="796" type="line"/>
     </contour>
     <contour>
-      <point x="1100" y="437" type="curve" smooth="yes"/>
+      <point x="1100" y="444" type="curve" smooth="yes"/>
       <point x="1138" y="1528" type="line" smooth="yes"/>
       <point x="1140" y="1596"/>
       <point x="1175" y="1621"/>
@@ -32,27 +32,27 @@
       <point x="1031" y="1820"/>
       <point x="938" y="1693"/>
       <point x="932" y="1535" type="curve" smooth="yes"/>
-      <point x="894" y="443" type="line" smooth="yes"/>
-      <point x="885" y="245"/>
-      <point x="797" y="177"/>
-      <point x="710" y="177" type="curve" smooth="yes"/>
-      <point x="623" y="177"/>
-      <point x="535" y="245"/>
-      <point x="526" y="443" type="curve" smooth="yes"/>
-      <point x="467" y="1804" type="line"/>
-      <point x="261" y="1802" type="line"/>
-      <point x="320" y="437" type="line" smooth="yes"/>
-      <point x="333" y="147"/>
-      <point x="489" y="-27"/>
-      <point x="710" y="-27" type="curve" smooth="yes"/>
-      <point x="931" y="-27"/>
-      <point x="1090" y="147"/>
+      <point x="894" y="450" type="line" smooth="yes"/>
+      <point x="887" y="252"/>
+      <point x="797" y="184"/>
+      <point x="710" y="184" type="curve" smooth="yes"/>
+      <point x="623" y="184"/>
+      <point x="535" y="252"/>
+      <point x="526" y="450" type="curve" smooth="yes"/>
+      <point x="467" y="1802" type="line"/>
+      <point x="261" y="1800" type="line"/>
+      <point x="320" y="444" type="line" smooth="yes"/>
+      <point x="333" y="154"/>
+      <point x="489" y="-20"/>
+      <point x="710" y="-20" type="curve" smooth="yes"/>
+      <point x="931" y="-20"/>
+      <point x="1090" y="154"/>
     </contour>
   </outline>
   <lib>
     <dict>
       <key>public.markColor</key>
-      <string>0.67,0.95,0.38,1</string>
+      <string>0.97,1,0,1</string>
     </dict>
   </lib>
 </glyph>

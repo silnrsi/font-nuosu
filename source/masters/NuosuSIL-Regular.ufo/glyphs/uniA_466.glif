@@ -57,14 +57,14 @@
     <contour>
       <point x="747" y="1478" type="line"/>
       <point x="854" y="1478" type="line"/>
-      <point x="854" y="1793" type="line"/>
-      <point x="747" y="1793" type="line"/>
+      <point x="854" y="1800" type="line"/>
+      <point x="747" y="1800" type="line"/>
     </contour>
   </outline>
   <lib>
     <dict>
       <key>public.markColor</key>
-      <string>0.67,0.95,0.38,1</string>
+      <string>0.97,1,0,1</string>
     </dict>
   </lib>
 </glyph>

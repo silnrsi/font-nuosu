@@ -22,22 +22,22 @@
       <point x="747" y="1084" type="line"/>
     </contour>
     <contour>
-      <point x="1262" y="1201" type="line"/>
+      <point x="1263" y="1199" type="line"/>
       <point x="286" y="1823" type="line"/>
       <point x="286" y="1056" type="line"/>
-      <point x="393" y="1056" type="line"/>
-      <point x="393" y="1681" type="line"/>
-      <point x="338" y="1669" type="line"/>
-      <point x="1313" y="1042" type="line"/>
-      <point x="1313" y="1793" type="line"/>
-      <point x="1207" y="1793" type="line"/>
-      <point x="1207" y="1186" type="line"/>
+      <point x="392" y="1056" type="line"/>
+      <point x="392" y="1681" type="line"/>
+      <point x="338" y="1665" type="line"/>
+      <point x="1314" y="1042" type="line"/>
+      <point x="1314" y="1800" type="line"/>
+      <point x="1208" y="1800" type="line"/>
+      <point x="1208" y="1186" type="line"/>
     </contour>
   </outline>
   <lib>
     <dict>
       <key>public.markColor</key>
-      <string>0.67,0.95,0.38,1</string>
+      <string>0.97,1,0,1</string>
     </dict>
   </lib>
 </glyph>

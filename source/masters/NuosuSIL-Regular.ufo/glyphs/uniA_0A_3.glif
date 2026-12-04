@@ -4,32 +4,32 @@
   <unicode hex="A0A3"/>
   <outline>
     <contour>
-      <point x="1344" y="0" type="line"/>
-      <point x="459" y="1729" type="line"/>
-      <point x="435" y="1689" type="line"/>
-      <point x="1216" y="1689" type="line"/>
-      <point x="1193" y="1729" type="line"/>
-      <point x="308" y="0" type="line"/>
+      <point x="1313" y="0" type="line"/>
+      <point x="428" y="1736" type="line"/>
+      <point x="404" y="1696" type="line"/>
+      <point x="1185" y="1696" type="line"/>
+      <point x="1162" y="1736" type="line"/>
+      <point x="277" y="0" type="line"/>
     </contour>
     <contour>
-      <point x="308" y="1793" type="line"/>
-      <point x="1193" y="64" type="line"/>
-      <point x="1216" y="104" type="line"/>
-      <point x="435" y="104" type="line"/>
-      <point x="459" y="64" type="line"/>
-      <point x="1344" y="1793" type="line"/>
+      <point x="277" y="1800" type="line"/>
+      <point x="1162" y="64" type="line"/>
+      <point x="1185" y="104" type="line"/>
+      <point x="404" y="104" type="line"/>
+      <point x="428" y="64" type="line"/>
+      <point x="1313" y="1800" type="line"/>
     </contour>
     <contour>
-      <point x="1199" y="1249" type="line"/>
-      <point x="1199" y="543" type="line"/>
-      <point x="1306" y="543" type="line"/>
-      <point x="1306" y="1249" type="line"/>
+      <point x="1168" y="1252" type="line"/>
+      <point x="1168" y="546" type="line"/>
+      <point x="1275" y="546" type="line"/>
+      <point x="1275" y="1252" type="line"/>
     </contour>
   </outline>
   <lib>
     <dict>
       <key>public.markColor</key>
-      <string>0.67,0.95,0.38,1</string>
+      <string>0.97,1,0,1</string>
     </dict>
   </lib>
 </glyph>

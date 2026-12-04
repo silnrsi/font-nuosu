@@ -5,40 +5,40 @@
   <anchor x="800" y="1900" name="top"/>
   <outline>
     <contour>
-      <point x="1200" y="1793" type="line"/>
-      <point x="1200" y="0" type="line"/>
-      <point x="1306" y="0" type="line"/>
-      <point x="1306" y="1793" type="line"/>
+      <point x="1208" y="1800" type="line"/>
+      <point x="1208" y="0" type="line"/>
+      <point x="1314" y="0" type="line"/>
+      <point x="1314" y="1800" type="line"/>
     </contour>
     <contour>
-      <point x="740" y="146" type="line"/>
-      <point x="846" y="146" type="line"/>
-      <point x="846" y="505" type="line"/>
-      <point x="740" y="505" type="line"/>
+      <point x="748" y="146" type="line"/>
+      <point x="854" y="146" type="line"/>
+      <point x="854" y="505" type="line"/>
+      <point x="748" y="505" type="line"/>
     </contour>
     <contour>
-      <point x="740" y="1287" type="line"/>
-      <point x="846" y="1287" type="line"/>
-      <point x="846" y="1646" type="line"/>
-      <point x="740" y="1646" type="line"/>
+      <point x="748" y="1287" type="line"/>
+      <point x="854" y="1287" type="line"/>
+      <point x="854" y="1646" type="line"/>
+      <point x="748" y="1646" type="line"/>
     </contour>
     <contour>
-      <point x="386" y="0" type="line"/>
-      <point x="386" y="1793" type="line"/>
-      <point x="279" y="1793" type="line"/>
-      <point x="279" y="0" type="line"/>
+      <point x="394" y="0" type="line"/>
+      <point x="394" y="1800" type="line"/>
+      <point x="287" y="1800" type="line"/>
+      <point x="287" y="0" type="line"/>
     </contour>
     <contour>
-      <point x="370" y="948" type="line"/>
-      <point x="370" y="843" type="line"/>
-      <point x="1216" y="843" type="line"/>
-      <point x="1216" y="948" type="line"/>
+      <point x="378" y="948" type="line"/>
+      <point x="378" y="843" type="line"/>
+      <point x="1224" y="843" type="line"/>
+      <point x="1224" y="948" type="line"/>
     </contour>
   </outline>
   <lib>
     <dict>
       <key>public.markColor</key>
-      <string>0.67,0.95,0.38,1</string>
+      <string>0.97,1,0,1</string>
     </dict>
   </lib>
 </glyph>

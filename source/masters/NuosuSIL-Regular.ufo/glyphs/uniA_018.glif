@@ -5,38 +5,38 @@
   <anchor x="800" y="1900" name="top"/>
   <outline>
     <contour>
-      <point x="385" y="0" type="line"/>
-      <point x="385" y="1793" type="line"/>
-      <point x="278" y="1793" type="line"/>
-      <point x="278" y="0" type="line"/>
+      <point x="424" y="0" type="line"/>
+      <point x="424" y="1800" type="line"/>
+      <point x="317" y="1800" type="line"/>
+      <point x="317" y="0" type="line"/>
     </contour>
     <contour>
-      <point x="369" y="948" type="line"/>
-      <point x="369" y="844" type="line"/>
-      <point x="1305" y="844" type="line"/>
-      <point x="1305" y="948" type="line"/>
+      <point x="408" y="952" type="line"/>
+      <point x="408" y="848" type="line"/>
+      <point x="1344" y="848" type="line"/>
+      <point x="1344" y="952" type="line"/>
     </contour>
     <contour>
-      <point x="659" y="896" type="curve" smooth="yes"/>
-      <point x="659" y="542"/>
-      <point x="898" y="171"/>
-      <point x="1279" y="18" type="curve"/>
-      <point x="1325" y="106" type="line"/>
-      <point x="975" y="234"/>
-      <point x="772" y="560"/>
-      <point x="772" y="896" type="curve" smooth="yes"/>
-      <point x="772" y="1232"/>
-      <point x="975" y="1558"/>
-      <point x="1325" y="1686" type="curve"/>
-      <point x="1279" y="1774" type="line"/>
-      <point x="898" y="1621"/>
-      <point x="659" y="1250"/>
+      <point x="698" y="900" type="curve" smooth="yes"/>
+      <point x="698" y="546"/>
+      <point x="937" y="175"/>
+      <point x="1318" y="22" type="curve"/>
+      <point x="1364" y="110" type="line"/>
+      <point x="1014" y="238"/>
+      <point x="811" y="564"/>
+      <point x="811" y="900" type="curve" smooth="yes"/>
+      <point x="811" y="1236"/>
+      <point x="1014" y="1562"/>
+      <point x="1364" y="1690" type="curve"/>
+      <point x="1318" y="1778" type="line"/>
+      <point x="937" y="1625"/>
+      <point x="698" y="1254"/>
     </contour>
   </outline>
   <lib>
     <dict>
       <key>public.markColor</key>
-      <string>0.67,0.95,0.38,1</string>
+      <string>0.97,1,0,1</string>
     </dict>
   </lib>
 </glyph>

@@ -28,28 +28,28 @@
       <point x="1314" y="0" type="line"/>
     </contour>
     <contour>
-      <point x="748" y="1793" type="line"/>
+      <point x="748" y="1800" type="line"/>
       <point x="748" y="60" type="line"/>
       <point x="854" y="60" type="line"/>
-      <point x="854" y="1793" type="line"/>
+      <point x="854" y="1800" type="line"/>
     </contour>
     <contour>
-      <point x="1279" y="1605" type="line"/>
-      <point x="260" y="920" type="line"/>
-      <point x="321" y="834" type="line"/>
-      <point x="1340" y="1520" type="line"/>
+      <point x="1279" y="1611" type="line"/>
+      <point x="260" y="926" type="line"/>
+      <point x="321" y="840" type="line"/>
+      <point x="1340" y="1526" type="line"/>
     </contour>
     <contour>
-      <point x="321" y="1605" type="line"/>
-      <point x="260" y="1520" type="line"/>
-      <point x="1279" y="834" type="line"/>
-      <point x="1340" y="920" type="line"/>
+      <point x="321" y="1611" type="line"/>
+      <point x="260" y="1526" type="line"/>
+      <point x="1279" y="840" type="line"/>
+      <point x="1340" y="926" type="line"/>
     </contour>
   </outline>
   <lib>
     <dict>
       <key>public.markColor</key>
-      <string>0.67,0.95,0.38,1</string>
+      <string>0.97,1,0,1</string>
     </dict>
   </lib>
 </glyph>
