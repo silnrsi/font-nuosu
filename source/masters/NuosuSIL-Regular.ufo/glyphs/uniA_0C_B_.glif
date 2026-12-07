@@ -5,16 +5,16 @@
   <anchor x="800" y="1900" name="top"/>
   <outline>
     <contour>
-      <point x="414" y="0" type="line"/>
-      <point x="521" y="0" type="line"/>
-      <point x="521" y="706" type="line"/>
-      <point x="414" y="706" type="line"/>
+      <point x="422" y="0" type="line"/>
+      <point x="529" y="0" type="line"/>
+      <point x="529" y="706" type="line"/>
+      <point x="422" y="706" type="line"/>
     </contour>
     <contour>
-      <point x="1063" y="0" type="line"/>
-      <point x="1170" y="0" type="line"/>
-      <point x="1170" y="706" type="line"/>
-      <point x="1063" y="706" type="line"/>
+      <point x="1071" y="0" type="line"/>
+      <point x="1178" y="0" type="line"/>
+      <point x="1178" y="706" type="line"/>
+      <point x="1071" y="706" type="line"/>
     </contour>
     <contour>
       <point x="213" y="1800" type="line"/>

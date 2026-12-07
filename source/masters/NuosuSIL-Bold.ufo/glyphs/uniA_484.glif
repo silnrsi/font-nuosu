@@ -4,37 +4,37 @@
   <unicode hex="A484"/>
   <outline>
     <contour>
-      <point x="1312" y="-31" type="line"/>
-      <point x="1312" y="1800" type="line"/>
-      <point x="1105" y="1800" type="line"/>
-      <point x="1105" y="175" type="line"/>
-      <point x="1187" y="225" type="line"/>
-      <point x="450" y="489" type="line"/>
-      <point x="383" y="302" type="line"/>
+      <point x="1300" y="-31" type="line"/>
+      <point x="1300" y="1800" type="line"/>
+      <point x="1093" y="1800" type="line"/>
+      <point x="1093" y="175" type="line"/>
+      <point x="1175" y="225" type="line"/>
+      <point x="438" y="489" type="line"/>
+      <point x="371" y="302" type="line"/>
     </contour>
     <contour>
-      <point x="717" y="1696" type="line"/>
-      <point x="717" y="640" type="line"/>
-      <point x="899" y="640" type="line"/>
-      <point x="899" y="1696" type="line"/>
+      <point x="705" y="1696" type="line"/>
+      <point x="705" y="640" type="line"/>
+      <point x="887" y="640" type="line"/>
+      <point x="887" y="1696" type="line"/>
     </contour>
     <contour>
-      <point x="494" y="640" type="line"/>
-      <point x="494" y="1696" type="line"/>
-      <point x="312" y="1696" type="line"/>
-      <point x="312" y="640" type="line"/>
+      <point x="482" y="640" type="line"/>
+      <point x="482" y="1696" type="line"/>
+      <point x="300" y="1696" type="line"/>
+      <point x="300" y="640" type="line"/>
     </contour>
     <contour>
-      <point x="1160" y="1056" type="line"/>
-      <point x="1160" y="1253" type="line"/>
-      <point x="454" y="1253" type="line"/>
-      <point x="454" y="1056" type="line"/>
+      <point x="1148" y="1056" type="line"/>
+      <point x="1148" y="1253" type="line"/>
+      <point x="442" y="1253" type="line"/>
+      <point x="442" y="1056" type="line"/>
     </contour>
   </outline>
   <lib>
     <dict>
       <key>public.markColor</key>
-      <string>0.67,0.95,0.38,1</string>
+      <string>0.97,1,0,1</string>
     </dict>
   </lib>
 </glyph>

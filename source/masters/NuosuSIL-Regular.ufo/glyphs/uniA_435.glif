@@ -40,22 +40,22 @@
       <point x="287" y="104" type="line"/>
     </contour>
     <contour>
-      <point x="333" y="390" type="line"/>
-      <point x="440" y="390" type="line"/>
-      <point x="440" y="785" type="line"/>
-      <point x="333" y="785" type="line"/>
+      <point x="332" y="390" type="line"/>
+      <point x="439" y="390" type="line"/>
+      <point x="439" y="785" type="line"/>
+      <point x="332" y="785" type="line"/>
     </contour>
     <contour>
-      <point x="748" y="390" type="line"/>
-      <point x="854" y="390" type="line"/>
-      <point x="854" y="785" type="line"/>
-      <point x="748" y="785" type="line"/>
+      <point x="747" y="390" type="line"/>
+      <point x="853" y="390" type="line"/>
+      <point x="853" y="785" type="line"/>
+      <point x="747" y="785" type="line"/>
     </contour>
     <contour>
-      <point x="1162" y="390" type="line"/>
-      <point x="1269" y="390" type="line"/>
-      <point x="1269" y="785" type="line"/>
-      <point x="1162" y="785" type="line"/>
+      <point x="1161" y="390" type="line"/>
+      <point x="1268" y="390" type="line"/>
+      <point x="1268" y="785" type="line"/>
+      <point x="1161" y="785" type="line"/>
     </contour>
   </outline>
   <lib>

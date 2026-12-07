@@ -5,37 +5,37 @@
   <anchor x="800" y="1900" name="top"/>
   <outline>
     <contour>
-      <point x="401" y="1257" type="line"/>
-      <point x="401" y="0" type="line"/>
-      <point x="508" y="0" type="line"/>
-      <point x="508" y="1154" type="line"/>
-      <point x="465" y="1124" type="line"/>
-      <point x="1264" y="848" type="line"/>
-      <point x="1301" y="946" type="line"/>
+      <point x="431" y="1257" type="line"/>
+      <point x="431" y="0" type="line"/>
+      <point x="538" y="0" type="line"/>
+      <point x="538" y="1154" type="line"/>
+      <point x="495" y="1124" type="line"/>
+      <point x="1294" y="848" type="line"/>
+      <point x="1331" y="946" type="line"/>
     </contour>
     <contour>
-      <point x="902" y="243" type="line"/>
-      <point x="1009" y="243" type="line"/>
-      <point x="1009" y="772" type="line"/>
-      <point x="902" y="772" type="line"/>
+      <point x="932" y="243" type="line"/>
+      <point x="1039" y="243" type="line"/>
+      <point x="1039" y="772" type="line"/>
+      <point x="932" y="772" type="line"/>
     </contour>
     <contour>
-      <point x="1188" y="1594" type="line"/>
-      <point x="309" y="1594" type="line"/>
-      <point x="309" y="1489" type="line"/>
-      <point x="1188" y="1489" type="line"/>
+      <point x="1218" y="1594" type="line"/>
+      <point x="339" y="1594" type="line"/>
+      <point x="339" y="1489" type="line"/>
+      <point x="1218" y="1489" type="line"/>
     </contour>
     <contour>
-      <point x="802" y="1282" type="line"/>
-      <point x="802" y="1800" type="line"/>
-      <point x="695" y="1800" type="line"/>
-      <point x="695" y="1282" type="line"/>
+      <point x="832" y="1282" type="line"/>
+      <point x="832" y="1800" type="line"/>
+      <point x="725" y="1800" type="line"/>
+      <point x="725" y="1282" type="line"/>
     </contour>
   </outline>
   <lib>
     <dict>
       <key>public.markColor</key>
-      <string>0.67,0.95,0.38,1</string>
+      <string>0.97,1,0,1</string>
     </dict>
   </lib>
 </glyph>

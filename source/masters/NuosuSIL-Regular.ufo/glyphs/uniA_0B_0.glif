@@ -5,35 +5,35 @@
   <anchor x="800" y="1900" name="top"/>
   <outline>
     <contour>
-      <point x="1345" y="1090" type="line"/>
-      <point x="554" y="638" type="line"/>
-      <point x="554" y="608" type="line"/>
-      <point x="1345" y="157" type="line"/>
-      <point x="1399" y="247" type="line"/>
-      <point x="698" y="647" type="line"/>
-      <point x="698" y="600" type="line"/>
-      <point x="1399" y="1000" type="line"/>
+      <point x="1335" y="1090" type="line"/>
+      <point x="544" y="638" type="line"/>
+      <point x="544" y="608" type="line"/>
+      <point x="1335" y="157" type="line"/>
+      <point x="1389" y="247" type="line"/>
+      <point x="688" y="647" type="line"/>
+      <point x="688" y="600" type="line"/>
+      <point x="1389" y="1000" type="line"/>
     </contour>
     <contour>
-      <point x="602" y="-45" type="line"/>
-      <point x="602" y="1552" type="line"/>
-      <point x="561" y="1525" type="line"/>
-      <point x="1305" y="1184" type="line"/>
-      <point x="1305" y="1800" type="line"/>
-      <point x="1198" y="1800" type="line"/>
-      <point x="1198" y="1303" type="line"/>
-      <point x="1240" y="1330" type="line"/>
-      <point x="495" y="1670" type="line"/>
-      <point x="495" y="130" type="line"/>
-      <point x="530" y="147" type="line"/>
-      <point x="245" y="377" type="line"/>
-      <point x="178" y="296" type="line"/>
+      <point x="592" y="-45" type="line"/>
+      <point x="592" y="1552" type="line"/>
+      <point x="551" y="1525" type="line"/>
+      <point x="1295" y="1184" type="line"/>
+      <point x="1295" y="1800" type="line"/>
+      <point x="1188" y="1800" type="line"/>
+      <point x="1188" y="1303" type="line"/>
+      <point x="1230" y="1330" type="line"/>
+      <point x="485" y="1670" type="line"/>
+      <point x="485" y="130" type="line"/>
+      <point x="520" y="147" type="line"/>
+      <point x="235" y="377" type="line"/>
+      <point x="168" y="296" type="line"/>
     </contour>
   </outline>
   <lib>
     <dict>
       <key>public.markColor</key>
-      <string>0.67,0.95,0.38,1</string>
+      <string>0.97,1,0,1</string>
     </dict>
   </lib>
 </glyph>

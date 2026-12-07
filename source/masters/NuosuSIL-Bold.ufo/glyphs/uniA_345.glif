@@ -37,22 +37,22 @@
       <point x="795" y="1559" type="curve"/>
     </contour>
     <contour>
-      <point x="319" y="0" type="line"/>
-      <point x="520" y="0" type="line"/>
-      <point x="520" y="533" type="line"/>
-      <point x="319" y="533" type="line"/>
+      <point x="326" y="0" type="line"/>
+      <point x="527" y="0" type="line"/>
+      <point x="527" y="533" type="line"/>
+      <point x="326" y="533" type="line"/>
     </contour>
     <contour>
-      <point x="691" y="0" type="line"/>
-      <point x="892" y="0" type="line"/>
-      <point x="892" y="533" type="line"/>
-      <point x="691" y="533" type="line"/>
+      <point x="700" y="0" type="line"/>
+      <point x="901" y="0" type="line"/>
+      <point x="901" y="533" type="line"/>
+      <point x="700" y="533" type="line"/>
     </contour>
     <contour>
-      <point x="1066" y="0" type="line"/>
-      <point x="1267" y="0" type="line"/>
-      <point x="1267" y="533" type="line"/>
-      <point x="1066" y="533" type="line"/>
+      <point x="1073" y="0" type="line"/>
+      <point x="1274" y="0" type="line"/>
+      <point x="1274" y="533" type="line"/>
+      <point x="1073" y="533" type="line"/>
     </contour>
     <contour>
       <point x="1305" y="869" type="line"/>
@@ -64,7 +64,7 @@
   <lib>
     <dict>
       <key>public.markColor</key>
-      <string>0.67,0.95,0.38,1</string>
+      <string>0.97,1,0,1</string>
     </dict>
   </lib>
 </glyph>

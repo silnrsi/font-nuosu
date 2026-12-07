@@ -5,8 +5,8 @@
   <anchor x="800" y="1900" name="top"/>
   <outline>
     <contour>
-      <point x="1305" y="1793" type="line"/>
-      <point x="1199" y="1793" type="line"/>
+      <point x="1305" y="1800" type="line"/>
+      <point x="1199" y="1800" type="line"/>
       <point x="1199" y="338" type="line"/>
       <point x="1240" y="365" type="line"/>
       <point x="511" y="691" type="line"/>

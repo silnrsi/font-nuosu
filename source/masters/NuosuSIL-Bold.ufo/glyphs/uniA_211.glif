@@ -4,38 +4,38 @@
   <unicode hex="A211"/>
   <outline>
     <contour>
-      <point x="925" y="1690" type="line"/>
-      <point x="718" y="1690" type="line"/>
-      <point x="718" y="447" type="line"/>
-      <point x="771" y="479" type="line"/>
-      <point x="218" y="740" type="line"/>
-      <point x="218" y="0" type="line"/>
-      <point x="425" y="0" type="line"/>
-      <point x="425" y="502" type="line"/>
-      <point x="372" y="447" type="line"/>
-      <point x="925" y="186" type="line"/>
+      <point x="962" y="1690" type="line"/>
+      <point x="755" y="1690" type="line"/>
+      <point x="755" y="447" type="line"/>
+      <point x="808" y="479" type="line"/>
+      <point x="255" y="740" type="line"/>
+      <point x="255" y="0" type="line"/>
+      <point x="462" y="0" type="line"/>
+      <point x="462" y="502" type="line"/>
+      <point x="409" y="447" type="line"/>
+      <point x="962" y="186" type="line"/>
     </contour>
     <contour>
-      <point x="800" y="1819" type="curve" smooth="yes"/>
-      <point x="463" y="1819"/>
-      <point x="245" y="1641"/>
-      <point x="164" y="1396" type="curve"/>
-      <point x="359" y="1331" type="line"/>
-      <point x="412" y="1487"/>
-      <point x="548" y="1622"/>
-      <point x="800" y="1622" type="curve" smooth="yes"/>
-      <point x="1052" y="1622"/>
-      <point x="1188" y="1487"/>
-      <point x="1241" y="1331" type="curve"/>
-      <point x="1436" y="1396" type="line"/>
-      <point x="1355" y="1641"/>
-      <point x="1137" y="1819"/>
+      <point x="837" y="1819" type="curve" smooth="yes"/>
+      <point x="500" y="1819"/>
+      <point x="282" y="1641"/>
+      <point x="201" y="1396" type="curve"/>
+      <point x="396" y="1331" type="line"/>
+      <point x="449" y="1487"/>
+      <point x="585" y="1622"/>
+      <point x="837" y="1622" type="curve" smooth="yes"/>
+      <point x="1089" y="1622"/>
+      <point x="1225" y="1487"/>
+      <point x="1278" y="1331" type="curve"/>
+      <point x="1473" y="1396" type="line"/>
+      <point x="1392" y="1641"/>
+      <point x="1174" y="1819"/>
     </contour>
   </outline>
   <lib>
     <dict>
       <key>public.markColor</key>
-      <string>0.67,0.95,0.38,1</string>
+      <string>0.97,1,0,1</string>
     </dict>
   </lib>
 </glyph>

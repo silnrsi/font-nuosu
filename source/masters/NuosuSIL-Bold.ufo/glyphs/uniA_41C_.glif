@@ -4,56 +4,56 @@
   <unicode hex="A41C"/>
   <outline>
     <contour>
-      <point x="336" y="532" type="line"/>
-      <point x="518" y="532" type="line"/>
-      <point x="518" y="930" type="line"/>
-      <point x="336" y="930" type="line"/>
+      <point x="359" y="532" type="line"/>
+      <point x="541" y="532" type="line"/>
+      <point x="541" y="930" type="line"/>
+      <point x="359" y="930" type="line"/>
     </contour>
     <contour>
-      <point x="1081" y="532" type="line"/>
-      <point x="1263" y="532" type="line"/>
-      <point x="1263" y="930" type="line"/>
-      <point x="1081" y="930" type="line"/>
+      <point x="1104" y="532" type="line"/>
+      <point x="1286" y="532" type="line"/>
+      <point x="1286" y="930" type="line"/>
+      <point x="1104" y="930" type="line"/>
     </contour>
     <contour>
-      <point x="1419" y="1803" type="curve"/>
-      <point x="1212" y="1803" type="line"/>
-      <point x="1212" y="1487"/>
-      <point x="1096" y="1124"/>
-      <point x="800" y="1124" type="curve" smooth="yes"/>
-      <point x="504" y="1124"/>
-      <point x="388" y="1487"/>
-      <point x="388" y="1803" type="curve"/>
-      <point x="181" y="1803" type="line"/>
-      <point x="181" y="1326"/>
-      <point x="399" y="925"/>
-      <point x="800" y="925" type="curve" smooth="yes"/>
-      <point x="1201" y="925"/>
-      <point x="1419" y="1326"/>
+      <point x="1442" y="1803" type="curve"/>
+      <point x="1235" y="1803" type="line"/>
+      <point x="1235" y="1487"/>
+      <point x="1119" y="1124"/>
+      <point x="823" y="1124" type="curve" smooth="yes"/>
+      <point x="527" y="1124"/>
+      <point x="411" y="1487"/>
+      <point x="411" y="1803" type="curve"/>
+      <point x="204" y="1803" type="line"/>
+      <point x="204" y="1326"/>
+      <point x="422" y="925"/>
+      <point x="823" y="925" type="curve" smooth="yes"/>
+      <point x="1224" y="925"/>
+      <point x="1442" y="1326"/>
     </contour>
     <contour>
-      <point x="555" y="-20" type="curve" smooth="yes"/>
-      <point x="772" y="-20"/>
-      <point x="906" y="118"/>
-      <point x="906" y="400" type="curve" smooth="yes"/>
-      <point x="906" y="975" type="line"/>
-      <point x="699" y="975" type="line"/>
-      <point x="699" y="400" type="line" smooth="yes"/>
-      <point x="699" y="222"/>
-      <point x="629" y="177"/>
-      <point x="555" y="177" type="curve" smooth="yes"/>
-      <point x="467" y="177"/>
-      <point x="416" y="247"/>
-      <point x="416" y="351" type="curve"/>
-      <point x="217" y="351" type="line"/>
-      <point x="217" y="144"/>
-      <point x="347" y="-20"/>
+      <point x="578" y="-20" type="curve" smooth="yes"/>
+      <point x="795" y="-20"/>
+      <point x="929" y="118"/>
+      <point x="929" y="400" type="curve" smooth="yes"/>
+      <point x="929" y="975" type="line"/>
+      <point x="722" y="975" type="line"/>
+      <point x="722" y="400" type="line" smooth="yes"/>
+      <point x="722" y="222"/>
+      <point x="652" y="177"/>
+      <point x="578" y="177" type="curve" smooth="yes"/>
+      <point x="490" y="177"/>
+      <point x="439" y="247"/>
+      <point x="439" y="351" type="curve"/>
+      <point x="240" y="351" type="line"/>
+      <point x="240" y="144"/>
+      <point x="370" y="-20"/>
     </contour>
   </outline>
   <lib>
     <dict>
       <key>public.markColor</key>
-      <string>0.67,0.95,0.38,1</string>
+      <string>0.97,1,0,1</string>
     </dict>
   </lib>
 </glyph>

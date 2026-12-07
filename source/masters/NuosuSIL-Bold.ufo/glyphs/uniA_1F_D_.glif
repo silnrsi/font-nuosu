@@ -5,34 +5,34 @@
   <anchor x="800" y="1900" name="top"/>
   <outline>
     <contour>
-      <point x="1292" y="536" type="line"/>
-      <point x="235" y="1042" type="line"/>
-      <point x="235" y="317" type="line"/>
-      <point x="434" y="317" type="line"/>
-      <point x="434" y="882" type="line"/>
-      <point x="329" y="788" type="line"/>
-      <point x="1365" y="292" type="line"/>
-      <point x="1365" y="1011" type="line"/>
-      <point x="1166" y="1011" type="line"/>
-      <point x="1166" y="486" type="line"/>
+      <point x="1282" y="536" type="line"/>
+      <point x="225" y="1042" type="line"/>
+      <point x="225" y="317" type="line"/>
+      <point x="424" y="317" type="line"/>
+      <point x="424" y="882" type="line"/>
+      <point x="319" y="788" type="line"/>
+      <point x="1355" y="292" type="line"/>
+      <point x="1355" y="1011" type="line"/>
+      <point x="1156" y="1011" type="line"/>
+      <point x="1156" y="486" type="line"/>
     </contour>
     <contour>
-      <point x="696" y="0" type="line"/>
-      <point x="893" y="0" type="line"/>
-      <point x="893" y="1457" type="line"/>
-      <point x="773" y="1371" type="line"/>
-      <point x="1285" y="1127" type="line"/>
-      <point x="1285" y="1800" type="line"/>
-      <point x="1088" y="1800" type="line"/>
-      <point x="1088" y="1326" type="line"/>
-      <point x="1205" y="1369" type="line"/>
-      <point x="696" y="1611" type="line"/>
+      <point x="686" y="0" type="line"/>
+      <point x="883" y="0" type="line"/>
+      <point x="883" y="1457" type="line"/>
+      <point x="763" y="1371" type="line"/>
+      <point x="1275" y="1127" type="line"/>
+      <point x="1275" y="1800" type="line"/>
+      <point x="1078" y="1800" type="line"/>
+      <point x="1078" y="1326" type="line"/>
+      <point x="1195" y="1369" type="line"/>
+      <point x="686" y="1611" type="line"/>
     </contour>
   </outline>
   <lib>
     <dict>
       <key>public.markColor</key>
-      <string>0.67,0.95,0.38,1</string>
+      <string>0.97,1,0,1</string>
     </dict>
   </lib>
 </glyph>

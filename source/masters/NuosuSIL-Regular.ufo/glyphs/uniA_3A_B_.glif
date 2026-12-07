@@ -4,18 +4,18 @@
   <unicode hex="A3AB"/>
   <outline>
     <contour>
-      <point x="310" y="1805" type="line"/>
-      <point x="217" y="1755" type="line"/>
-      <point x="1221" y="0" type="line"/>
-      <point x="1325" y="0" type="line"/>
-      <point x="1325" y="1800" type="line"/>
-      <point x="1221" y="1800" type="line"/>
-      <point x="232" y="46" type="line"/>
-      <point x="325" y="-5" type="line"/>
-      <point x="1234" y="1610" type="line"/>
-      <point x="1218" y="1615" type="line"/>
-      <point x="1218" y="187" type="line"/>
-      <point x="1232" y="192" type="line"/>
+      <point x="290" y="1805" type="line"/>
+      <point x="197" y="1755" type="line"/>
+      <point x="1201" y="0" type="line"/>
+      <point x="1305" y="0" type="line"/>
+      <point x="1305" y="1800" type="line"/>
+      <point x="1201" y="1800" type="line"/>
+      <point x="212" y="46" type="line"/>
+      <point x="305" y="-5" type="line"/>
+      <point x="1214" y="1610" type="line"/>
+      <point x="1198" y="1615" type="line"/>
+      <point x="1198" y="187" type="line"/>
+      <point x="1212" y="192" type="line"/>
     </contour>
   </outline>
   <lib>
