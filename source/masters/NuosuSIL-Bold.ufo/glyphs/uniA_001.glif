@@ -4,7 +4,7 @@
   <unicode hex="A001"/>
   <outline>
     <component base="uniA002"/>
-    <component base="_xtone" xOffset="-100"/>
+    <component base="_xtone"/>
   </outline>
   <lib>
     <dict>

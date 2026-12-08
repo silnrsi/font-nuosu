@@ -52,8 +52,8 @@
       <point x="769" y="-20"/>
       <point x="883" y="111"/>
       <point x="883" y="380" type="curve"/>
-      <point x="882" y="970" type="line"/>
-      <point x="775" y="970" type="line"/>
+      <point x="883" y="970" type="line"/>
+      <point x="776" y="970" type="line"/>
       <point x="776" y="380" type="line" smooth="yes"/>
       <point x="776" y="144"/>
       <point x="684" y="85"/>

@@ -32,8 +32,8 @@
       <point x="325" y="1800" type="curve"/>
     </contour>
     <contour>
-      <point x="837" y="641" type="line"/>
-      <point x="838" y="515" type="line"/>
+      <point x="837" y="643" type="line"/>
+      <point x="837" y="515" type="line"/>
       <point x="1342" y="856" type="line"/>
       <point x="1280" y="942" type="line"/>
     </contour>
