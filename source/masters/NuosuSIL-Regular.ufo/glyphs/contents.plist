@@ -4,8 +4,6 @@
 <dict>
   <key>.notdef</key>
   <string>_notdef.glif</string>
-  <key>.null</key>
-  <string>_null.glif</string>
   <key>A</key>
   <string>A_.glif</string>
   <key>AE</key>
@@ -28,26 +26,6 @@
   <string>C_.glif</string>
   <key>Ccedilla</key>
   <string>C_cedilla.glif</string>
-  <key>CombAcute</key>
-  <string>C_ombA_cute.glif</string>
-  <key>CombBreve</key>
-  <string>C_ombB_reve.glif</string>
-  <key>CombCaron</key>
-  <string>C_ombC_aron.glif</string>
-  <key>CombCedilla</key>
-  <string>C_ombC_edilla.glif</string>
-  <key>CombCircum</key>
-  <string>C_ombC_ircum.glif</string>
-  <key>CombDiaer</key>
-  <string>C_ombD_iaer.glif</string>
-  <key>CombGrave</key>
-  <string>C_ombG_rave.glif</string>
-  <key>CombOgonek</key>
-  <string>C_ombO_gonek.glif</string>
-  <key>CombRingAbv</key>
-  <string>C_ombR_ingA_bv.glif</string>
-  <key>CombTilde</key>
-  <string>C_ombT_ilde.glif</string>
   <key>D</key>
   <string>D_.glif</string>
   <key>Delta</key>
@@ -70,16 +48,8 @@
   <string>F_.glif</string>
   <key>G</key>
   <string>G_.glif</string>
-  <key>GrCapDelta</key>
-  <string>G_rC_apD_elta.glif</string>
-  <key>GrCapOmega</key>
-  <string>G_rC_apO_mega.glif</string>
-  <key>GrCapPi</key>
-  <string>G_rC_apP_i.glif</string>
   <key>H</key>
   <string>H_.glif</string>
-  <key>HyphenMinus</key>
-  <string>H_yphenM_inus.glif</string>
   <key>I</key>
   <string>I_.glif</string>
   <key>Iacute</key>
@@ -96,8 +66,6 @@
   <string>K_.glif</string>
   <key>L</key>
   <string>L_.glif</string>
-  <key>LtnCapEsh</key>
-  <string>L_tnC_apE_sh.glif</string>
   <key>M</key>
   <string>M_.glif</string>
   <key>N</key>
