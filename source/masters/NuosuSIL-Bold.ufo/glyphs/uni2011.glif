@@ -4,7 +4,12 @@
   <unicode hex="2011"/>
   <anchor x="355" y="1040" name="U"/>
   <outline>
-    <component base="HyphenMinus"/>
+    <contour>
+      <point x="86" y="397" type="line"/>
+      <point x="624" y="397" type="line"/>
+      <point x="624" y="555" type="line"/>
+      <point x="86" y="555" type="line"/>
+    </contour>
   </outline>
   <lib>
     <dict>

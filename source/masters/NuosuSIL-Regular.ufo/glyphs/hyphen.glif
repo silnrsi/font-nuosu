@@ -3,7 +3,12 @@
   <advance width="709"/>
   <unicode hex="002D"/>
   <outline>
-    <component base="uni00AD"/>
+    <contour>
+      <point x="86" y="398" type="line"/>
+      <point x="623" y="398" type="line"/>
+      <point x="623" y="556" type="line"/>
+      <point x="86" y="556" type="line"/>
+    </contour>
   </outline>
   <lib>
     <dict>
