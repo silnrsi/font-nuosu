@@ -12,8 +12,8 @@ fi
 
 # configure tests
 tests="AllChars Proof"
-urls='url(../references/NuosuSIL-Regular.ttf)=refR url(../results/NuosuSIL-Regular.ttf)=R url(../references/NotoSansYi-Regular.ttf)=noto'
-ufo='source/NuosuSIL-Regular.ufo'
+urls='url(../references/NuosuSIL-Regular.ttf)=refR url(../references/NuosuSIL-Medium.ttf)=refM url(../references/NuosuSIL-SemiBold.ttf)=refSB url(../references/NuosuSIL-Bold.ttf)=refB url(../results/NuosuSIL-Regular.ttf)=R url(../results/NuosuSIL-Medium.ttf)=M url(../results/NuosuSIL-SemiBold.ttf)=SB url(../results/NuosuSIL-Bold.ttf)=B url(../references/NotoSansYi-Regular.ttf)=noto'
+ufo='source/masters/NuosuSIL-Regular.ufo'
 
 # list all the fonts to test
 fonts=''

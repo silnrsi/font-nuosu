@@ -1,6 +1,5 @@
-glyph_name,sort_final,sort_design,usv
+glyph_name,sort_final,sort_design,USV
 .notdef,0,20000,
-.null,1,20001,
 nonmarkingreturn,2,20002,
 space,3,20003,0020
 exclam,4,20004,0021
@@ -1598,19 +1597,4 @@ uniFF64,1595,31595,FF64
 uniFF65,1596,31596,FF65
 uniFFFC,1597,31597,FFFC
 uniFFFD,1598,31598,FFFD
-CombAcute,1599,31599,
-CombBreve,1600,31600,
-CombCaron,1601,31601,
-CombCedilla,1602,31602,
-CombCircum,1603,31603,
-CombDiaer,1604,31604,
-CombGrave,1605,31605,
-CombOgonek,1606,31606,
-CombRingAbv,1607,31607,
-CombTilde,1608,31608,
-GrCapDelta,1609,31609,
-GrCapOmega,1610,31610,
-GrCapPi,1611,31611,
-HyphenMinus,1612,31612,
-LtnCapEsh,1613,31613,
 _xtone,9000,9000,

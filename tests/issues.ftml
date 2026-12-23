@@ -4,7 +4,13 @@
   <head>
     <fontscale>200</fontscale>
     <fontsrc label="refR">url(../references/NuosuSIL-Regular.ttf)</fontsrc>
+    <fontsrc label="refM">url(../references/NuosuSIL-Medium.ttf)</fontsrc>
+    <fontsrc label="refSB">url(../references/NuosuSIL-SemiBold.ttf)</fontsrc>
+    <fontsrc label="refB">url(../references/NuosuSIL-Bold.ttf)</fontsrc>
     <fontsrc label="R">url(../results/NuosuSIL-Regular.ttf)</fontsrc>
+    <fontsrc label="M">url(../results/NuosuSIL-Medium.ttf)</fontsrc>
+    <fontsrc label="SB">url(../results/NuosuSIL-SemiBold.ttf)</fontsrc>
+    <fontsrc label="B">url(../results/NuosuSIL-Bold.ttf)</fontsrc>
     <fontsrc label="noto">url(../references/NotoSansYi-Regular.ttf)</fontsrc>
     <title>Issues</title>
   </head>

@@ -5,7 +5,13 @@
     <comment>Background colors: light orange: includes a character from Unicode version 14.0 or later; light red: a character is missing from UFO; light green: a character is new in this version of the font</comment>
     <fontscale>200</fontscale>
     <fontsrc label="refR">url(../references/NuosuSIL-Regular.ttf)</fontsrc>
+    <fontsrc label="refM">url(../references/NuosuSIL-Medium.ttf)</fontsrc>
+    <fontsrc label="refSB">url(../references/NuosuSIL-SemiBold.ttf)</fontsrc>
+    <fontsrc label="refB">url(../references/NuosuSIL-Bold.ttf)</fontsrc>
     <fontsrc label="R">url(../results/NuosuSIL-Regular.ttf)</fontsrc>
+    <fontsrc label="M">url(../results/NuosuSIL-Medium.ttf)</fontsrc>
+    <fontsrc label="SB">url(../results/NuosuSIL-SemiBold.ttf)</fontsrc>
+    <fontsrc label="B">url(../results/NuosuSIL-Bold.ttf)</fontsrc>
     <fontsrc label="noto">url(../references/NotoSansYi-Regular.ttf)</fontsrc>
     <title>AllChars auto</title>
   </head>
@@ -196,23 +202,7 @@
     </test>
     <test label="U+3008">
       <comment>uni3008</comment>
-      <string>\u003008 \u003009 \u00300A \u00300B \u00300C \u00300D \u00300E \u00300F \u003010 \u003011 \u003012 \u003013 \u003014 \u003015 \u003016 \u003017</string>
-    </test>
-    <test background="#f0fff0" label="U+3018">
-      <comment>uni3018</comment>
-      <string>\u003018</string>
-    </test>
-    <test background="#f0fff0" label="U+3019">
-      <comment>uni3019</comment>
-      <string>\u003019</string>
-    </test>
-    <test background="#f0fff0" label="U+301A">
-      <comment>uni301A</comment>
-      <string>\u00301A</string>
-    </test>
-    <test background="#f0fff0" label="U+301B">
-      <comment>uni301B</comment>
-      <string>\u00301B</string>
+      <string>\u003008 \u003009 \u00300A \u00300B \u00300C \u00300D \u00300E \u00300F \u003010 \u003011 \u003012 \u003013 \u003014 \u003015 \u003016 \u003017 \u003018 \u003019 \u00301A \u00301B</string>
     </test>
     <test label="U+30FB">
       <comment>uni30FB</comment>
@@ -252,21 +242,13 @@
     </test>
     <test label="U+FF0C">
       <comment>uniFF0C</comment>
-      <string>\u00FF0C</string>
-    </test>
-    <test background="#f0fff0" label="U+FF0D">
-      <comment>uniFF0D</comment>
-      <string>\u00FF0D</string>
-    </test>
-    <test label="U+FF0E">
-      <comment>uniFF0E</comment>
-      <string>\u00FF0E \u00FF0F</string>
+      <string>\u00FF0C \u00FF0D \u00FF0E \u00FF0F</string>
     </test>
     <test label="U+FF1A">
       <comment>uniFF1A</comment>
       <string>\u00FF1A \u00FF1B</string>
     </test>
-    <test background="#f0fff0" label="U+FF1F">
+    <test label="U+FF1F">
       <comment>uniFF1F</comment>
       <string>\u00FF1F</string>
     </test>
@@ -282,25 +264,9 @@
       <comment>uniFF5B</comment>
       <string>\u00FF5B \u00FF5C \u00FF5D \u00FF5E</string>
     </test>
-    <test background="#f0fff0" label="U+FF61">
+    <test label="U+FF61">
       <comment>uniFF61</comment>
-      <string>\u00FF61</string>
-    </test>
-    <test background="#f0fff0" label="U+FF62">
-      <comment>uniFF62</comment>
-      <string>\u00FF62</string>
-    </test>
-    <test background="#f0fff0" label="U+FF63">
-      <comment>uniFF63</comment>
-      <string>\u00FF63</string>
-    </test>
-    <test background="#f0fff0" label="U+FF64">
-      <comment>uniFF64</comment>
-      <string>\u00FF64</string>
-    </test>
-    <test background="#f0fff0" label="U+FF65">
-      <comment>uniFF65</comment>
-      <string>\u00FF65</string>
+      <string>\u00FF61 \u00FF62 \u00FF63 \u00FF64 \u00FF65</string>
     </test>
     <test label="U+FFFC">
       <comment>uniFFFC</comment>
